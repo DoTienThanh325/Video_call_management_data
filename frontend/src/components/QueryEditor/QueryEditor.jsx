@@ -63,7 +63,7 @@ export default function QueryEditor({ value, onChange, mode, modeConfig }) {
   };
 
   return (
-    <div className="editor-wrapper">
+    <div className="editor-wrapper" style={{ height: '100%', flex: 1, minHeight: 0 }}>
       <Editor
         height="100%"
         defaultLanguage="javascript"

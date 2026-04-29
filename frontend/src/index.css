@@ -463,6 +463,24 @@ body {
 }
 
 /* ═══════════════════════════════════════════════════════════
+   RESIZER
+══════════════════════════════════════════════════════════ */
+.resizer {
+  height: 4px;
+  background: var(--bg-primary);
+  cursor: row-resize;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background var(--transition);
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.resizer:hover, .resizer:active {
+  background: var(--mode-accent, #3b82f6);
+}
+
+/* ═══════════════════════════════════════════════════════════
    RESULT PANEL
 ══════════════════════════════════════════════════════════ */
 .result-section {
